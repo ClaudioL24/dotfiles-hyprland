@@ -1,6 +1,7 @@
 # CachyOS Hyprland dotfiles
 
-My personal Hyprland setup on CachyOS: White and black (used Phos wallpaper as main theme, see link below), lightweight, with several small tools written from scratch.
+Phos (Houseki no Kuni) theme inspired, linked at the bottom.
+Hyprland setup on CachyOS: White and black, minimalist, lightweight, with several small tools.
 
 ![Desktop](assets/desktop.png)
 
@@ -80,10 +81,9 @@ The weather widget queries [wttr.in](https://wttr.in), which estimates the locat
 - [Bibata Cursor](https://github.com/ful1e5/Bibata_Cursor) (GPL-3.0). The Bibata-Gem cursor is derived from it and keeps that license.
 - [LazyVim](https://github.com/LazyVim/LazyVim) starter for the Neovim config.
 - [CachyOS](https://cachyos.org) default shell configuration.
+- [Claude](https://Claude.ai) did most of the heavy lifting.
 
 ## Wallpapers
-
-Not included in this repository. All rights belong to their respective creators.
 
 - Desktop, Phos (Houseki no Kuni): https://wallhaven.cc/w/ymy58l
 - Lock screen, Diamond (Houseki no Kuni): https://imgur.com/a/nZmLwzS
