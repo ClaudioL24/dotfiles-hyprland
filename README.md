@@ -1,9 +1,12 @@
 # CachyOS Hyprland dotfiles
 
-My personal Hyprland setup on CachyOS: black and white, lightweight, with several small tools written from scratch.
+My personal Hyprland setup on CachyOS: White and black (used Phos wallpaper as main theme, see link below), lightweight, with several small tools written from scratch.
 
-<!-- Add a screenshot: save it as assets/desktop.png and uncomment the next line -->
-<!-- ![Desktop](assets/desktop.png) -->
+![Desktop](assets/desktop.png)
+
+![Launcher](assets/launcher.png)
+
+![Terminal](assets/terminal.png)
 
 ## Components
 
