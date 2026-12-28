@@ -80,3 +80,10 @@ The weather widget queries [wttr.in](https://wttr.in), which estimates the locat
 - [Bibata Cursor](https://github.com/ful1e5/Bibata_Cursor) (GPL-3.0). The Bibata-Gem cursor is derived from it and keeps that license.
 - [LazyVim](https://github.com/LazyVim/LazyVim) starter for the Neovim config.
 - [CachyOS](https://cachyos.org) default shell configuration.
+
+## Wallpapers
+
+Not included in this repository. All rights belong to their respective creators.
+
+- Desktop, Phos (Houseki no Kuni): https://wallhaven.cc/w/ymy58l
+- Lock screen, Diamond (Houseki no Kuni): https://imgur.com/a/nZmLwzS
