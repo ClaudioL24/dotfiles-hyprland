@@ -1,0 +1,7 @@
+configuration {
+  modes: "drun,run,window";
+  show-icons: false;
+  display-window: "󰍉";
+}
+
+@theme "~/.config/rofi/menu.rasi"

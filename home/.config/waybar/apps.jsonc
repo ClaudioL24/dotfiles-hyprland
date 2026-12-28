@@ -1,0 +1,32 @@
+{
+  "layer": "overlay",
+  "position": "bottom",
+  "exclusive": false,
+  "output": "HDMI-A-3",
+  "height": 34,
+  "margin-left": 1620,
+  "margin-right": 4,
+  "margin-bottom": 178,
+  "modules-right": [
+    "network",
+    "bluetooth",
+    "tray"
+  ],
+  "network": {
+    "format-ethernet": "󰈀",
+    "format-wifi": "󰖩",
+    "format-disconnected": "󰖪",
+    "tooltip-format": "{ifname} {ipaddr}",
+    "on-click": "kitty -e nmtui"
+  },
+  "bluetooth": {
+    "format": "󰂯",
+    "format-disabled": "󰂲",
+    "format-connected": "󰂱",
+    "on-click": "blueman-manager"
+  },
+  "tray": {
+    "icon-size": 16,
+    "spacing": 10
+  }
+}

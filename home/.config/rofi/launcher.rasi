@@ -1,0 +1,17 @@
+configuration {
+  display-drun: "󰍉";
+  drun-match-fields: "name";
+  drun-display-format: "{name}";
+  show-icons: true;
+}
+* { font: "CaskaydiaCove Nerd Font 11"; background-color: transparent; text-color: #ffffff; }
+window   { width: 280px; height: 140px; location: center; anchor: center; border: 0; }
+mainbox  { spacing: 8px; children: [ inputbar, listview ]; }
+inputbar { expand: false; spacing: 10px; children: [ prompt, entry ]; }
+prompt   { font: "CaskaydiaCove Nerd Font Propo 17"; vertical-align: 0.5; }
+entry    { background-color: #ffffff; text-color: #000000; padding: 4px 8px; }
+listview { require-input: true; lines: 3; fixed-height: true; dynamic: false; scrollbar: false; spacing: 4px; margin: 0 0 0 31px; }
+element  { padding: 3px 8px; spacing: 8px; background-color: #000000b0; }
+element selected { background-color: #ffffff; text-color: #000000; }
+element-text { text-color: inherit; }
+element-icon { size: 18px; }

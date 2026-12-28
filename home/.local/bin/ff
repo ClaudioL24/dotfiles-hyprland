@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+dir="$HOME/.config/fastfetch"
+cols=$(tput cols 2>/dev/null || echo 80)
+# La imagen es casi cuadrada: alto = ancho / 2
+if   [ "$cols" -ge 100 ]; then args=(--logo-width 46 --logo-height 23)
+elif [ "$cols" -ge 76 ];  then args=(--logo-width 26 --logo-height 13)
+else                           args=(--logo none)
+fi
+exec fastfetch -c "$dir/config.jsonc" "${args[@]}" "$@"

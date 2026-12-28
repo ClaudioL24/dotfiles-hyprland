@@ -1,0 +1,51 @@
+[session]
+default = "Hyprland (uwsm-managed)"
+
+[user]
+default = "moon"
+
+[appearance]
+scheme = "Synced"
+hide_logo = true
+corner_radius_scale = 0.0
+font_family = "CaskaydiaCove Nerd Font"
+
+[appearance.palette]
+primary = "#e8e8e8"
+on_primary = "#0d0d0d"
+secondary = "#a0a0a0"
+on_secondary = "#0d0d0d"
+tertiary = "#ffffff"
+on_tertiary = "#0d0d0d"
+error = "#ff6b6b"
+on_error = "#0d0d0d"
+surface = "#0d0d0d"
+on_surface = "#e8e8e8"
+surface_variant = "#1a1a1a"
+on_surface_variant = "#a0a0a0"
+outline = "#707070"
+shadow = "#000000"
+hover = "#2a2a2a"
+on_hover = "#ffffff"
+
+[appearance.wallpaper]
+path = "/var/lib/noctalia-greeter/fondo-dia.png"
+fill_mode = "crop"
+
+[appearance.wallpapers.HDMI-A-2]
+path = "/var/lib/noctalia-greeter/negro.png"
+fill_mode = "stretch"
+
+[clock]
+position = "bottom-right"
+time_format = "{:%H\n%M}"
+date_format = ""
+time_font_size = 120
+
+[cursor]
+theme = "Bibata-Gem"
+size = 24
+path = "/usr/share/icons"
+
+[output]
+name = "HDMI-A-3"

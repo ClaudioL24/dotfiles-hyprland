@@ -1,0 +1,26 @@
+* { font-family: "CaskaydiaCove Nerd Font"; font-size: 12px; color: #0d0d0d;
+    border: none; border-radius: 0; min-height: 0; min-width: 0; }
+window#waybar { background: transparent; }
+
+/* Píldoras */
+#tools, #clock { background: #e8e8e8; border-radius: 12px; margin: 4px; padding: 8px 0; }
+
+/* Workspaces */
+#workspaces { background: transparent; margin: 4px; padding: 8px 0; }
+#workspaces button, #workspaces button.active { background: transparent; }
+#workspaces button { padding: 3px 0; margin: 1px 4px; }
+#workspaces button label { color: #777777; }
+#workspaces button.active label { color: #ffffff; }
+
+/* Iconos */
+#custom-apps, #custom-weather, #custom-system, #custom-volume { padding: 5px 0; margin: 0; }
+#custom-apps, #custom-system, #custom-volume {
+    font-family: "CaskaydiaCove Nerd Font Propo"; font-size: 19px; }
+
+/* Ajuste fino del centrado */
+#custom-apps   { padding-left: 6px; }
+#custom-system { padding-left: 8px; }
+#custom-volume { padding-left: 8px; }
+
+tooltip { background: #e8e8e8; border-radius: 12px; }
+tooltip label { padding: 8px; color: #0d0d0d; }

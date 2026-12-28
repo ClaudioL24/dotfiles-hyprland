@@ -1,0 +1,14 @@
+* { font: "CaskaydiaCove Nerd Font 10"; background-color: transparent; text-color: #ffffff;
+    border-color: #ffffff; }
+window   { width: 380px; location: center; anchor: center; background-color: #000000; border: 2px; border-radius: 0; }
+mainbox  { padding: 10px; spacing: 8px; border: 0; children: [ inputbar, listview ]; }
+inputbar { spacing: 8px; border: 0; children: [ prompt, entry ]; }
+prompt   { expand: false; vertical-align: 0.5; font: "CaskaydiaCove Nerd Font Propo 15"; }
+entry    { background-color: #ffffff; text-color: #000000; padding: 4px 8px; placeholder: ""; }
+listview { lines: 5; columns: 1; fixed-height: true; dynamic: false; scrollbar: false; spacing: 2px; border: 0; padding: 0; }
+element  { padding: 4px 8px; spacing: 8px; border: 0; }
+element normal.normal, element alternate.normal, element normal.active, element alternate.active,
+element normal.urgent, element alternate.urgent { background-color: transparent; text-color: #ffffff; }
+element selected.normal, element selected.active, element selected.urgent { background-color: #ffffff; text-color: #000000; }
+element-text { text-color: inherit; background-color: transparent; }
+element-icon { size: 16px; background-color: transparent; }

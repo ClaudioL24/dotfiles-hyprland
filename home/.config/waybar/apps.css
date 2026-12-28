@@ -1,0 +1,23 @@
+* { font-family: "CaskaydiaCove Nerd Font Propo"; font-size: 20px; color: #e8e8e8;
+    border: none; min-height: 0; }
+window#waybar { background: transparent; }
+.modules-right { background: #2a2a2a; border: 3px solid #000000; border-radius: 0; padding: 0 8px; }
+#network, #bluetooth, #tray { padding: 0 6px; }
+
+menu, menu * { font-size: 13px; }
+menu { border-radius: 0; border: 1px solid #000000; }
+menu menuitem { padding: 2px 8px; border-radius: 0; }
+
+menu separator {
+  min-height: 1px;
+  background-color: #555555;
+  margin: 4px 8px;
+}
+
+decoration,
+window.popup decoration,
+.csd.popup decoration {
+  border-radius: 0;
+  box-shadow: none;
+  border: none;
+}

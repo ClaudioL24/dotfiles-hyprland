@@ -1,0 +1,38 @@
+{
+  "logo": {
+    "type": "kitty-direct",
+    "source": "~/.config/fastfetch/imagen.png",
+    "width": 46,
+    "height": 23,
+    "padding": { "top": 1, "left": 2, "right": 4 }
+  },
+  "display": {
+    "separator": "  \u2192  ",
+    "color": { "keys": "38;2;232;232;232", "output": "38;2;170;170;170" }
+  },
+  "modules": [
+    "break",
+    { "type": "custom", "format": "{#38;2;232;232;232}\uf17c{#38;2;170;170;170}       Arch BTW (not really)" },
+    { "type": "kernel", "key": "\u251c \uf013", "format": "{release}" },
+    { "type": "packages", "key": "\u251c \uf1b2" },
+    { "type": "shell", "key": "\u2514 \uf120" },
+    "break",
+    { "type": "command", "key": "{#}", "text": "python3 ~/.config/fastfetch/info.py wm" },
+    { "type": "terminal", "key": "\u251c \uf120" },
+    { "type": "terminalfont", "key": "\u251c \uf031", "format": "{name} (Terminal)" },
+    { "type": "custom", "key": "\u2514 \uf031", "format": "CaskaydiaCove Nerd Font (Interface)" },
+    "break",
+    { "type": "title", "format": "{#38;2;232;232;232}\udb82\udeab{#38;2;170;170;170}       {user-name}@{host-name}" },
+    { "type": "cpu", "key": "\u251c \udb83\udee0", "format": "{name}" },
+    { "type": "gpu", "key": "\u251c \udb82\udcae", "hideType": "integrated", "format": "{name}" },
+    { "type": "memory", "key": "\u251c \udb80\udf5b" },
+    { "type": "disk", "key": "\u251c \uf0a0", "folders": "/", "format": "{size-total} (NVMe)" },
+    { "type": "disk", "key": "\u251c \udb80\udeca", "folders": "/mnt/datos", "format": "{size-total} (SATA)" },
+    { "type": "command", "key": "\u251c \uf108", "text": "python3 ~/.config/fastfetch/info.py mon HDMI-A-3 Main" },
+    { "type": "command", "key": "\u2514 \uf108", "text": "python3 ~/.config/fastfetch/info.py mon HDMI-A-2 Secondary" },
+    "break",
+    { "type": "command", "key": "\u251c \uf017", "text": "python3 ~/.config/fastfetch/info.py sesion" },
+    { "type": "command", "key": "\u2514 \uf073", "text": "python3 ~/.config/fastfetch/info.py edad" },
+    "break"
+  ]
+}

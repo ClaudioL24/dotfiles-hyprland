@@ -1,0 +1,64 @@
+{
+  "reload_style_on_change": true,
+  "layer": "top",
+  "position": "right",
+  "width": 38,
+  "modules-left": [
+    "hyprland/workspaces"
+  ],
+  "modules-center": [],
+  "modules-right": [
+    "group/tools",
+    "clock#time"
+  ],
+  "clock#time": {
+    "format": "{:%H\n%M}",
+    "justify": "center",
+    "tooltip": false,
+    "on-click": "python3 ~/.config/waybar/popup.py calendar"
+  },
+  "custom/apps": {
+    "format": "󰅁",
+    "tooltip": false,
+    "on-click": "python3 ~/.config/waybar/popup.py apps",
+    "align": 0.5,
+    "justify": "center"
+  },
+  "custom/weather": {
+    "exec": "python3 ~/.config/waybar/bar.py weather",
+    "return-type": "json",
+    "justify": "center",
+    "align": 0.5,
+    "tooltip": false,
+    "on-click": "python3 ~/.config/waybar/popup.py weather"
+  },
+  "custom/system": {
+    "format": "󰘚",
+    "on-click": "python3 ~/.config/waybar/popup.py system",
+    "tooltip": false,
+    "align": 0.5,
+    "justify": "center"
+  },
+  "custom/volume": {
+    "exec": "python3 ~/.config/waybar/bar.py volume",
+    "return-type": "json",
+    "on-click": "python3 ~/.config/waybar/popup.py volume",
+    "on-scroll-up": "wpctl set-volume -l 1 @DEFAULT_AUDIO_SINK@ 5%+",
+    "on-scroll-down": "wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%-",
+    "align": 0.5,
+    "justify": "center"
+  },
+  "output": "HDMI-A-3",
+  "group/tools": {
+    "orientation": "inherit",
+    "modules": [
+      "custom/apps",
+      "custom/weather",
+      "custom/system",
+      "custom/volume"
+    ]
+  },
+  "hyprland/workspaces": {
+    "all-outputs": true
+  }
+}
