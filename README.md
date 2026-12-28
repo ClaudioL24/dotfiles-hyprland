@@ -1,6 +1,7 @@
 # CachyOS Hyprland dotfiles
 
-Phos (Houseki no Kuni) theme inspired, linked at the bottom.
+Theme inspired by Phos (Houseki no Kuni) - image links at the bottom.
+
 Hyprland setup on CachyOS: White and black, minimalist, lightweight, with several small tools.
 
 ![Desktop](assets/desktop.png)
