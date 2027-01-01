@@ -12,10 +12,10 @@ Hyprland setup on CachyOS: White and black, minimalistic, lightweight, with seve
 
 ## Cursor
 
-### Bibata-Dia
+### Diamond Theme
 ![Diamond-theme](assets/cursor-dia.png)
 
-### Bibata-Gem
+### Dark-gem Theme
 ![Gem-theme](assets/cursor-gem.png)
 
 ## Components
