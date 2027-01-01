@@ -10,6 +10,14 @@ Hyprland setup on CachyOS: White and black, minimalistic, lightweight, with seve
 
 ![Terminal](assets/terminal.png)
 
+## Cursor
+
+### Bibata-Dia
+![Diamond-theme](assets/cursor-dia.png)
+
+### Bibata-Gem
+![Gem-theme](assets/cursor-gem.png)
+
 ## Components
 
 | Role | Tool |
@@ -41,17 +49,17 @@ AMD Ryzen 5 7600X, NVIDIA RTX 3060 Ti, 32 GB DDR5, two 1920x1080 monitors.
 
 | Keys | Action |
 | --- | --- |
-| `Super + Return` | Terminal |
-| `Super + Space` | App launcher |
-| `Super + E` / `T` | File manager / editor |
-| `Super + W` / `Super + Shift + W` | LibreWolf / Helium |
-| `Super + Q` | Close window |
-| `Super + V` | Clipboard history |
-| `Super + A` | Restore notification |
-| `Super + L` | Lock screen |
-| `Super + Alt + C` | Power menu |
-| `Print` | Capture a region |
-| `Super + Print` / `Shift + Print` | Capture monitor / window |
+|| Super + ` | Show the keybinding cheatsheet |
+| Super + H J K L | Move focus between windows |
+| Super + Shift + H J K L | Move the window |
+| Super + Ctrl + H / L | Previous / next workspace |
+| Super + Ctrl + J | Go to an empty workspace |
+| Super + Ctrl + number | Go to workspace |
+| Super + Shift + Ctrl + number | Send window to workspace and follow it |
+| Super + Shift + Alt + number | Send window to workspace without following |
+| Super + T | Toggle split direction |
+| Super + Shift + Escape | Lock screen |
+| Ctrl + Print | Record a region |
 
 ## Repository layout
 
