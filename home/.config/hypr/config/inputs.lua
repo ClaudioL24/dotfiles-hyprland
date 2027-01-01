@@ -2,7 +2,7 @@
 
 hl.config({
 	input = {
-		-- sensitivity = -0.25,
+		-- sensitivity = 0.0,
 		accel_profile = "flat",
 		kb_layout = "us",
 		kb_variant = "altgr-intl",

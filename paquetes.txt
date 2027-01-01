@@ -68,6 +68,8 @@ flatpak
 fsarchiver
 git
 github-cli
+gitleaks
+gpu-screen-recorder
 gst-libav
 gst-plugin-dav1d
 gst-plugin-pipewire
@@ -87,6 +89,7 @@ hyprpicker
 hyprpolkitagent
 hyprshot
 hyprsunset
+imagemagick
 inetutils
 iwd
 jfsutils
@@ -101,6 +104,7 @@ lib32-vulkan-icd-loader
 lib32-vulkan-radeon
 libdvdcss
 libgsf
+libinput-tools
 libopenraw
 libreoffice-fresh
 librewolf
@@ -183,6 +187,7 @@ sg3_utils
 smartmontools
 snapper
 sof-firmware
+solaar
 sudo
 sysfsutils
 texinfo

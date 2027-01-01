@@ -141,3 +141,9 @@ hl.window_rule({
 	},
 	no_focus = true,
 })
+-- Noticias de Endfield: flotantes y centradas
+hl.window_rule({
+	match = { class = "^(steam_app_4732690)$", title = "^(UIPlatform)$" },
+	float = true,
+	center = true,
+})
